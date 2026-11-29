@@ -1,0 +1,21 @@
+{
+  "hash": "3b1129de",
+  "configHash": "80ba55e9",
+  "lockfileHash": "1c4ec859",
+  "browserHash": "e48d1519",
+  "optimized": {
+    "vue": {
+      "src": "../../node_modules/vue/dist/vue.runtime.esm-bundler.js",
+      "file": "vue.js",
+      "fileHash": "982135d1",
+      "needsInterop": false
+    },
+    "gsap": {
+      "src": "../../node_modules/gsap/index.js",
+      "file": "gsap.js",
+      "fileHash": "4d7c83a9",
+      "needsInterop": false
+    }
+  },
+  "chunks": {}
+}
