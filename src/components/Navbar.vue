@@ -96,9 +96,9 @@ onBeforeUnmount(() => {
       <a
         href="#home"
         class="logo"
-        aria-label="SITAHT, back to home"
+        aria-label="AUGA, back to home"
         @click.prevent="navigate('home')"
-        ><BrandMark :size="29" /><span>SITAHT<sup>®</sup></span></a
+        ><BrandMark :size="29" /><span>AUGA<sup>®</sup></span></a
       >
       <nav class="desktop-nav" aria-label="Main navigation">
         <a

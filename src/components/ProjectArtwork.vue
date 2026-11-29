@@ -285,7 +285,7 @@ const prefix = computed(
       <g v-else-if="project.variant === 'portfolio'">
         <rect width="640" height="390" fill="#171322" />
         <rect x="28" y="26" width="584" height="339" rx="5" fill="#100e19" stroke="#3c2d50" />
-        <text x="52" y="63" fill="#e1d7f2" font-size="13" font-weight="700">SITAHT®</text>
+        <text x="52" y="63" fill="#e1d7f2" font-size="13" font-weight="700">AUGA®</text>
         <g font-size="6" fill="#b4a7c3">
           <text x="380" y="61">ABOUT</text>
           <text x="434" y="61">TEAM</text>

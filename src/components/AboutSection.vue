@@ -83,7 +83,7 @@ import { scrollToSection } from '../composables/useScrollAnimation'
             <circle cx="151" cy="388" r="3" fill="#b49aff" />
           </svg>
           <div class="collective-center">
-            <BrandMark :size="58" /><span class="mono">SITAHT</span>
+            <BrandMark :size="58" /><span class="mono">AUGA</span>
           </div>
           <span class="orbit-word orbit-word-1">Teamwork<span>01</span></span
           ><span class="orbit-word orbit-word-2">Creativity<span>02</span></span

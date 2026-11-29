@@ -29,10 +29,10 @@ onBeforeUnmount(() => {
     class="loading-screen"
     :class="{ 'is-done': done }"
     role="status"
-    aria-label="Loading the SITAHT experience"
+    aria-label="Loading the AUGA experience"
   >
     <div class="loading-brand">
-      <BrandMark :size="44" /><span>SITAHT<sup>®</sup></span>
+      <BrandMark :size="44" /><span>AUGA<sup>®</sup></span>
     </div>
     <div class="loading-bottom">
       <span class="mono">A collective of possibilities</span>

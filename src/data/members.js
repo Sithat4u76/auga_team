@@ -1,7 +1,7 @@
 // This is the only file you need to edit to update the team.
 export const members = [
   {
-    id: 'sitaht',
+    id: 'sithat',
     number: '01',
     name: 'SITAHT',
     role: 'Full-Stack Developer',

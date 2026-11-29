@@ -47,7 +47,7 @@ onBeforeUnmount(() => context?.revert())
         </div>
         <h1 id="hero-title">
           <span class="hero-we">WE ARE</span
-          ><span class="hero-name">SITAHT<span class="hero-name-dot">®</span></span
+          ><span class="hero-name">AUGA<span class="hero-name-dot">®</span></span
           ><span class="hero-team">CREATIVE TEAM<span class="tiny-star">✳</span></span>
         </h1>
         <p class="hero-description">

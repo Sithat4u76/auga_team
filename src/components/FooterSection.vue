@@ -68,10 +68,10 @@ onBeforeUnmount(() => observer?.disconnect())
       <a
         href="#home"
         class="logo footer-logo"
-        aria-label="SITAHT, back to top"
+        aria-label="AUGA, back to top"
         @click.prevent="scrollToSection('home')"
-        ><BrandMark :size="27" /><span>SITAHT<sup>®</sup></span></a
-      ><span class="mono">© 2026 SITAHT CREATIVE TEAM</span
+        ><BrandMark :size="27" /><span>AUGA<sup>®</sup></span></a
+      ><span class="mono">© 2026 AUGA CREATIVE TEAM</span
       ><span class="mono footer-credit"
         >DESIGNED WITH CREATIVITY <span class="text-lilac">&</span> TECHNOLOGY
         <BrandMark :size="15"
